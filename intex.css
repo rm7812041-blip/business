@@ -143,10 +143,14 @@
     .buttleft{
         top: 50%;
         left: 5%;
+        width: 30px;
+        height: 30px;
     }
     .buttright{
         top: 50%;
         right: 5%;
+        width: 30px;
+        height: 30px;
     }
 }
 
@@ -164,9 +168,13 @@
     .buttleft{
         top: 43%;
         left: 5%;
+        width: 30px;
+        height: 30px;
     }
     .buttright{
         top: 43%;
         right: 5%;
+        width: 30px;
+        height: 30px;
     }
 }
