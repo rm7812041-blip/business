@@ -34,4 +34,4 @@ function buttright(){
     current=(current-1+slides.length)%slides.length;
     updateSlide();
 }
-setInterval(buttleft,3000)
+setInterval(buttleft,4000)
