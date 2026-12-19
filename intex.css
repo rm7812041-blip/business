@@ -2,6 +2,7 @@
     padding: opx;
     margin: 0px;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 /*----------------------------------------navbar----------------------------------------*/
 
@@ -81,20 +82,35 @@
         display: none;
     }
 } */
+
 .homea:hover{
     color: blue;
 }
 
-
 /*----------------------------------home-page-------------------------------*/
 
-.home1{
+
+.home{
     position: relative;
+    display: flex;
+
+}
+.home1{
+    /* position: relative; */
+    width: 100%;
+    height: 700px;
+
+}
+.home2{
+    /* position: relative; */
+    width: 100%;
+    height: 700px;
+    display: none;
 
 }
 .image1{
     width: 100%;
-    height: 700px;
+    height: 100%;
     object-fit: cover;
     /* position: relative; */
 }
@@ -122,6 +138,8 @@
     border-radius: 50%;
     background-color: aqua;
 }
+.buttleft:hover{
+    box-shadow:10px 10px 10px 10px blue}
 .buttright{
     position: absolute;
     right: 200px;
@@ -131,12 +149,19 @@
     height: 50px;
     border-radius: 50%;
     background-color: aquamarine;
+    
 }
+.buttright:hover{
+    box-shadow:4px 4px 3px 4px blue}
 
 @media screen and (min-width:426px) and (max-width:768px) {
-    .image1{
+    .home{
         width: 100%;
         height: 620px;
+    }
+    .image1{
+        width: 100%;
+        height: 100%;
     }
     .txtbox{
         width: 40%;
@@ -159,9 +184,14 @@
 }
 
 @media screen and (min-width:320px) and (max-width:425px) {
-    .image1{
+    .home{
         width: 100%;
         height: 620px;
+
+    }
+    .image1{
+        width: 100%;
+        height: 100%;
     }
     .txtbox{
         width: 70%;
@@ -180,6 +210,7 @@
         right: 5%;
         width: 30px;
         height: 30px;
+
     }
 }
 
