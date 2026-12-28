@@ -233,7 +233,7 @@
     width: 100%;
     /* height: 20%; */
     height: 100px;
-    background-color: blue;
+    /* background-color: blue; */
 
 }
 
@@ -250,14 +250,14 @@
 .aboutbox21{
     width: 676px;
     height: 400px;
-    background-color: green;
+    /* background-color: green; */
     padding: 10px;
 }
 
 .aboutbox22{
     width: 900px;
     height: 400px;
-    background-color: red;
+    /* background-color: red; */
 }
 
 .aboutimg1{
@@ -275,14 +275,14 @@
 .aboutbox31{
     width: 926px;
     height: 300px;
-    background-color:yellow;
+    /* background-color:yellow; */
     padding: 10px;
 }
 
 .aboutbox32{
     width: 650px ;
     height: 300px;
-    background-color:rgb(50, 6, 87);
+    /* background-color:rgb(50, 6, 87); */
 }
 
 .aboutimg2{
