@@ -136,10 +136,10 @@
     width: 50px;
     height: 50px;
     border-radius: 50%;
-    background-color: aqua;
+    background-color: aquamarine;
 }
 .buttleft:hover{
-    box-shadow:10px 10px 10px 10px blue}
+    box-shadow:0px 0px 20px blue}
 .buttright{
     position: absolute;
     right: 200px;
@@ -152,7 +152,7 @@
     
 }
 .buttright:hover{
-    box-shadow:4px 4px 3px 4px blue}
+    box-shadow:0px 0px 20px blue}
 
 @media screen and (min-width:426px) and (max-width:768px) {
     .home{
