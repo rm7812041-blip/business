@@ -214,6 +214,85 @@
     }
 }
 
+
+/*----------------------------------about-page-------------------------------*/
+
+.aboutbox{
+    width: 100%;
+    /* height: 700px; */
+    background-color: aqua;
+    /* padding: 20px; */
+}
+
+.aboutbox1{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    /* height: 20%; */
+    height: 100px;
+    background-color: blue;
+
+}
+
+.aboutbox1>h2{
+    width: 220px;
+    height: 6px;
+    border: double;
+}
+
+.aboutbox2{
+    display: flex;
+    flex-wrap: wrap;
+}
+.aboutbox21{
+    width: 676px;
+    height: 400px;
+    background-color: green;
+    padding: 10px;
+}
+
+.aboutbox22{
+    width: 900px;
+    height: 400px;
+    background-color: red;
+}
+
+.aboutimg1{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+
+.aboutbox3{
+    display: flex;
+    flex-wrap: wrap;
+}
+.aboutbox31{
+    width: 926px;
+    height: 300px;
+    background-color:yellow;
+    padding: 10px;
+}
+
+.aboutbox32{
+    width: 650px ;
+    height: 300px;
+    background-color:rgb(50, 6, 87);
+}
+
+.aboutimg2{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+
 /*----------------------------------service-page-------------------------------*/
 
 .servicebox{
